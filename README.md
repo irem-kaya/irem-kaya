@@ -22,9 +22,7 @@ outside the terminal: i care about education equity; led a team supporting visua
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-## featured project
-[![go-leaderboard](https://img.shields.io/badge/go--leaderboard-000000?style=for-the-badge&logo=go&logoColor=white)](https://github.com/irem-kaya/go-leaderboard)
-Real-time leaderboard API built with Go, Redis, and WebSockets — includes demo mode, Swagger docs, and CI/CD.
+[![go-leaderboard](https://img.shields.io/badge/go--leaderboard-000000?style=for-the-badge&logo=go&logoColor=white)
 
 **ai / ml**
 
