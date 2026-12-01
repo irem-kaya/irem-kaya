@@ -10,12 +10,7 @@ i'm a **mgt. information systems grad** living at the crossroads of machine lear
 
 i research things nobody asked me to research, and i stay up way too late doing it. i think that's the best way.
 
-**what keeps me busy:**
-- building **9-service e-commerce microservices** (`Java`, `Spring Boot`, `RabbitMQ`, `AWS`)
-- engineering **real-time fraud detection** & **ETL forecasting pipelines** (`Python`, `FastAPI`, `Redpanda`, `Redis`)
-- training **CNN models** on mammography scans & tinkering with **autonomous AI agents**
-- leading a volunteer team for 8 months to support **visually impaired students**
-- strong opinions on coffee, a keyboard too loud for 2am, and lofi on repeat. ^_^
+**outside the terminal:** i care deeply about education equity; i led a volunteer team for 8 months building study workflows and support systems for visually impaired students. strong opinions on coffee, a keyboard that's too loud for 2am, and lofi on repeat. ^_^
 
 <br clear="right"/>
 
@@ -23,10 +18,20 @@ i research things nobody asked me to research, and i stay up way too late doing 
 
 ### things i've built & shipped
 
-- **[e-commerce-simulation-system](https://github.com/irem-kaya/e-commerce-simulation-system)** — distributed 9-service backend architecture with `Java`, `Spring Boot`, `PostgreSQL`, `RabbitMQ`, `Keycloak`, and `Docker` on `AWS`.
-- **real-time fraud detection** — low-latency, event-driven streaming pipeline built with `Python`, `FastAPI`, `Redpanda`, and `Redis`.
-- **food-sector demand forecasting** — automated ETL workflows and time-series forecasting models developed for a `TÜBİTAK 2209-A` research project (`Python`, `SQL`, `Power BI`).
-- **medical imaging & nlp** — CNN computer vision pipelines trained on mammography DICOM scans and BERT fine-tuning (TEKNOFEST Health AI Finalist).
+- **[E-Commerce Microservices Platform](https://github.com/irem-kaya/eticaret-microservice)** — *n11 TalentHub Bootcamp Final Project*  
+  architected and built a 9-service distributed e-commerce backend using `Java`, `Spring Boot`, and `Spring Cloud` with a `React.js` frontend. integrated `Keycloak` for secure auth, `RabbitMQ` for asynchronous event-driven messaging, `Iyzico` payment simulation, a `Gemini API` chatbot, and real-time Slack webhook notifications—fully containerized with `Docker` and deployed via `GitHub Actions` CI/CD on `AWS`.
+
+- **real-time fraud detection platform**  
+  engineered an event-driven, low-latency streaming pipeline using `Python`, `FastAPI`, `Redpanda`, `Redis`, and `PostgreSQL` to evaluate transactional data in real time.
+
+- **food-sector demand forecasting** — *TÜBİTAK 2209-A Research Project (Lead Researcher)*  
+  built automated ETL workflows and predictive time-series models (`Python`, `MySQL`, `MS SQL Server`, `Power BI`) to forecast supply-chain demand and reduce waste.
+
+- **medical imaging & clinical nlp** — *TEKNOFEST Health AI Finalist (Technical Lead)*  
+  managed CNN computer vision model training on mammography DICOM scans and fine-tuned `BERT` models for clinical text analysis, reaching the finals among 5,300+ teams.
+
+- **low-latency backend tinkering**  
+  built an independent, high-throughput leaderboard system from scratch in `Go` to explore low-latency patterns and concurrency after graduation.
 
 ---
 
