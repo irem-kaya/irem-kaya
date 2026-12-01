@@ -6,7 +6,7 @@
 
 ### the person behind the code
 
-i'm a **mgt. information systems grad** living at the crossroads of machine learning, data engineering, and thoughtful backend software and i like it chaotic there.
+i'm a mgt. information systems grad living at the crossroads of machine learning, data engineering, and thoughtful backend software and i like it chaotic there.
 
 i research things nobody asked me to research, and i stay up way too late doing it. i think that's the best way.
 
