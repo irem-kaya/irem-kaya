@@ -24,10 +24,10 @@ i research things nobody asked me to research, and i stay up way too late doing 
 - **real-time fraud detection platform**  
   engineered an event-driven, low-latency streaming pipeline using `Python`, `FastAPI`, `Redpanda`, `Redis`, and `PostgreSQL` to evaluate transactional data in real time.
 
-- **food-sector demand forecasting** — *TÜBİTAK 2209-A Research Project (Lead Researcher)*  
+- **food-sector demand forecasting** — *TÜBİTAK 2209-A Research Project *  
   built automated ETL workflows and predictive time-series models (`Python`, `MySQL`, `MS SQL Server`, `Power BI`) to forecast supply-chain demand and reduce waste.
 
-- **medical imaging & clinical nlp** — *TEKNOFEST Health AI Finalist (Technical Lead)*  
+- **medical imaging & clinical nlp** — *TEKNOFEST Health AI Finalist *  
   managed CNN computer vision model training on mammography DICOM scans and fine-tuned `BERT` models for clinical text analysis, reaching the finals among 5,300+ teams.
 
 - **low-latency backend tinkering**  
