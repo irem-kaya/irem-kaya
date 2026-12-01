@@ -19,7 +19,7 @@ i research things nobody asked me to research, and i stay up way too late doing 
 ### things i've built & shipped
 
 - **[E-Commerce Microservices Platform](https://github.com/irem-kaya/eticaret-microservice)** - n11 TalentHub Bootcamp Final Project 
-  architected and built a 9-service distributed e-commerce backend using `Java`, `Spring Boot`, and `Spring Cloud` with a `React.js` frontend. integrated `Keycloak` for secure auth, `RabbitMQ` for asynchronous event-driven messaging, `Iyzico` payment simulation, a `Gemini API` chatbot, and real-time Slack webhook notifications fully containerized with `Docker` and deployed via `GitHub Actions` CI/CD on `AWS`.
+  architected and built a 9-service distributed e-commerce backend using `Java`, `Spring Boot` and `Spring Cloud` with a `React.js` frontend. integrated `Keycloak` for secure auth, `RabbitMQ` for asynchronous event-driven messaging, `Iyzico` payment simulation, a `Gemini API` chatbot, and real-time Slack webhook notifications fully containerized with `Docker` and deployed via `GitHub Actions` CI/CD on `AWS`.
 
 - **real-time fraud detection platform**  
   engineered an event-driven, low-latency streaming pipeline using `Python`, `FastAPI`, `Redpanda`, `Redis`, and `PostgreSQL` to evaluate transactional data in real time.
